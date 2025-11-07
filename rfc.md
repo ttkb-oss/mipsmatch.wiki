@@ -1,1 +1,1 @@
-* [URNs V0](./rfc/urns-v0)
+* [URNs V0](../Identifiers)
