@@ -107,7 +107,7 @@ Given a range of bytes containing binary MIPS instructions:
 
     This is effectively a [Fletch-64 checksum calculation](https://en.wikipedia.org/wiki/Fletcher%27s_checksum),
     however, the modulus is different.
-5. A URN is assembled by taking the unpadded $$size$$ and the calculated $$hash$$ and building a urn:
+5. A URN is assembled by taking the unpadded $$size$$ and the calculated $$hash$$ and building the identifier:
 
     ```
     urn:decomp:match:fingerprint:0:{size}:{hash:x}
