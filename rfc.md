@@ -1,1 +1,1 @@
-* [URNs V0](../Identifiers)
+* [URNs V0](Identifiers)
