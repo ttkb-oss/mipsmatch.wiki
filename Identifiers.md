@@ -27,9 +27,9 @@ address as well.
 Having URNs for decompilation "units" provides a way for unrelated systems to refer to the
 same fragment of machine code without needing a copy of that code. These identifiers are
 currently being used to find duplicate functions and segments, but could also be used to
-index a large corpus of machine code. It makes it simple and cheap to group identical
-functions without having to ever compare the full machine code of those functions directly
-with one another.
+index decompiled code, find programs with related code, and more. It makes it simple and
+cheap to group identical functions without having to ever compare the full machine code of
+those functions directly with one another.
 
 The identifier can be used for any decompilation "unit". That could be a __fragment__ of
 contiguous machine instructions, all of the instructions in a __function__, all of the
