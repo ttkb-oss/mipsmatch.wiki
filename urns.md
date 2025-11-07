@@ -176,8 +176,8 @@ fn find<W: Write>(
     let mut rm: u64 = 1;
 
     // prime the removal hash
-    for _ in 0..(size - 1) {
-        rm = (options.radix * rm) % options.modulus;
+    for _ in 1..size {
+        rm = (radix * rm) % modulus;
     }
 
     // seed the initial hash
@@ -209,7 +209,6 @@ fn find<W: Write>(
     }
 }
 ```
-
 
 
 ## Considerations
