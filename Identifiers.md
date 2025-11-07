@@ -7,7 +7,7 @@ addressable identifiers that can also be used to quickly find code in binary blo
 > [!NOTE]
 >
 > ```
-> urn:decomp:match:fingerprint:0:8:41E00088
+> urn:decomp:match:fingerprint:0:8:41e00088
 > ```
 >
 > A URN for the simplest C function (`void f(void) {}`) compiled for MIPS using your favorite compiler (yes, even that one).
