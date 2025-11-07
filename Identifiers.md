@@ -20,7 +20,7 @@ entropy fingerprint which can then be used to find that same code in binary file
 a corpus of machine code for identical records.
 
 The original purpose of this identifier was primarily to "grep" binaries for duplicate code, but
-it's design also allows some confidence that two ranges of code are identical without needing
+its design also allows some confidence that two ranges of code are identical without needing
 access to both ranges at the same time. This makes it suitable for use as a checksum and content
 address as well.
 
@@ -237,7 +237,7 @@ my experience that these effect match quality. This should be addressed in a lat
 
 ### Existing Use
 
-This has scheme been used since 3/2025 on the [sotn-decomp](https://github.com/Xeeynamo/sotn-decomp) project for identifying duplicated code and selecting symbols when importing new overlays. It's been used primarily on PS1 and
+This has scheme been used since 3/2025 on the [sotn-decomp](https://github.com/Xeeynamo/sotn-decomp) project for identifying duplicated code and selecting symbols when importing new overlays. It has been used primarily on PS1 and
 PSP binaries. Because it can be used to cluster "identical" functions, existing decompiled overlays are used to
 determine a "best" name when starting an overlay. It is also used to identify likely source file splits in `.text`
 sections.
@@ -246,7 +246,7 @@ sections.
 
 A block-based hash function would provide a value with higher entropy and reduce the likelihood of two urns
 pointing to completely different functions. Such a collision hasn't been knowingly encountered, but it is a
-possibility. The hash function was chosen for it's ability quickly find matches in raw files without need for
+possibility. The hash function was chosen for its ability to quickly find matches in raw files without need for
 other configuration, simplicity of implementation, portability, and good-enough entropy.
 
 The radix and modulus for the rolling hash were chosen to not need more than 64-bits during calculation. To
@@ -260,7 +260,7 @@ dealing with thousands of segments and thousands of functions (fingerprints for 
 
 At one point the URN had the arch in it, but that seems unnecessary. The haystack binary format may not be
 the same as the binary format that generated the URN, and need not be. However, it is necessary to know the
-arch, or at least the endianness of any haystack before searching it to ensure it's instructions are normalized
+arch, or at least the endianness of any haystack before searching it to ensure its instructions are normalized
 correctly.
 
 ### Additional Work
