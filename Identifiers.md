@@ -37,7 +37,7 @@ code in a __segment__ (containing one or more functions), or an entire code (`.t
 __section__ of a binary.
 
 Searching for the URN in a binary should be possible with just the data provided in the URN,
-and some assumptions about the format of the binary (primarily endianness, but possibly
+and some assumptions about the format of the haystack binary (primarily endianness, but possibly
 target architecture).
 
 Non-goals:
