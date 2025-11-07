@@ -23,7 +23,9 @@ same section of code without needing a copy of that code. These are currently be
 to find duplicate functions, but could also be used to index a large corpus of machine
 code. The scheme described below allows someone with MIPS machine code to create a
 high entropy fingerprint which can then be used to find that same code in binary files
-or possibly query a corpus of machine code for identical records.
+or possibly query a corpus of machine code for identical records. It makes it simple and
+cheap to group identical functions without having to ever compare the full machine code
+of those functions directly with one another.
 
 A decompilation "unit" could be a __fragment__ of contiguous machine instructions, all of
 the instructions in a __function__, all of the code in a __segment__ (containing one or more
@@ -244,3 +246,6 @@ At one point the URN had the arch in it, but that seems unnecessary. The haystac
 the same as the binary format that generated the URN, and need not be. However, it is necessary to know the
 arch, or at least the endianness of any haystack before searching it to ensure it's instructions are normalized
 correctly.
+
+Part of the intended output of this work is producing sets of well known fingerprint URNs to aid in identifying
+SDK versions and cross-game copying.
