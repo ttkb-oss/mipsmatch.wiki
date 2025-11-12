@@ -105,7 +105,7 @@ Given a range of bytes containing binary MIPS instructions:
     operation is a `mod` on the accumulated value, the resulting has always falls into an unsigned
     32-bit value.
 
-    This is effectively a [Fletch-64 checksum calculation](https://en.wikipedia.org/wiki/Fletcher%27s_checksum),
+    This is effectively a [Fletcher-64 checksum calculation](https://en.wikipedia.org/wiki/Fletcher%27s_checksum),
     however, the modulus is different.
 5. A URN is assembled by taking the unpadded $$size$$ and the calculated $$hash$$ and building the identifier:
 
